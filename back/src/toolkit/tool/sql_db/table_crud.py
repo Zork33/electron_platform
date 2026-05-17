@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from toolkit.tool.abc.sql_db.tool import SqlDb as AbstractSqlDb
 from toolkit.tool.sql_db.query_executor import Query
 

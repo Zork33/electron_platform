@@ -1,0 +1,31 @@
+[run]
+source =
+    back/src/system
+    back/src/object_container
+    back/src/logic/catalog
+    back/src/logic/entity/user_auth_confirm_code
+    back/src/logic/service/auth
+    back/src/toolkit/abc
+    back/src/toolkit/tool/abc
+    back/src/toolkit/tool/user_auth_jwt_manager
+    db_migrator
+
+[report]
+omit =
+    back/src/data_framework/*
+    back/src/logic/entity/user/*
+    back/src/object_container/cleaner.py
+    back/src/object_container/mixin.py
+    back/src/object_container/storage.py
+    back/src/toolkit/adapter/*
+    back/src/toolkit/abc/adapter.py
+    back/src/toolkit/abc/toolkit_metadata.py
+    back/src/toolkit/tool/abc/file_storage/tool.py
+    back/src/toolkit/tool/abc/sql_db/tool.py
+    back/src/toolkit/tool/email_sender/*
+    back/src/toolkit/tool/file_manager/*
+    back/src/toolkit/tool/file_storage/*
+    back/src/toolkit/tool/image_cropper/*
+    back/src/toolkit/tool/sql_db/*
+    back/src/toolkit/tool/telegram_bot/*
+    db_migrator/renum.py
